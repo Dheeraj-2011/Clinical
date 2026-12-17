@@ -1,0 +1,1 @@
+Mh=data.frame(Subjid=c(101,102),Mhterm=c('05mg','10mg'))
